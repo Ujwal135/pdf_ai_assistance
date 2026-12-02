@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDF AI Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>PDF AI Assistant</h2>
+
+            <!-- Upload PDF -->
+            <button id="uploadBtn">
+                + Upload PDF
+            </button>
+
+            <input
+                type="file"
+                id="pdfInput"
+                accept=".pdf,application/pdf"
+                hidden
+            >
+
+            <!-- Document List -->
+            <h3>Your Documents</h3>
+
+            <div id="documentList">
+                Loading documents...
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+        <main class="chat-container">
+
+            <!-- Header -->
+            <header class="chat-header">
+
+                <h2>Document Assistant</h2>
+
+                <p>Ask questions from your uploaded documents</p>
+
+            </header>
+
+
+            <!-- Document Selection -->
+            <div class="document-selection">
+
+                <label for="documentSelect">
+                    Select Document:
+                </label>
+
+                <select id="documentSelect">
+
+                    <option value="">
+                        All Documents
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Chat Messages -->
+            <section
+                id="chatMessages"
+                class="chat-messages"
+            >
+
+                <div class="welcome-message">
+
+                    <h2>How can I help you today?</h2>
+
+                    <p>
+                        Select a document and ask anything about its content.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Chat Input -->
+            <div class="chat-input-container">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask something about your documents..."
+                >
+
+                <button id="sendBtn">
+                    Send
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
